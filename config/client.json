@@ -1,0 +1,15 @@
+﻿{
+  "name": "AGVARES RP",
+  "version": "0.1.0",
+  "server": {
+    "name": "AGVARES RP",
+    "address": "SERVER_IP",
+    "port": 7777,
+    "version": "0.3.7"
+  },
+  "client": {
+    "auto_update": true,
+    "language": "ru",
+    "first_launch": true
+  }
+}
